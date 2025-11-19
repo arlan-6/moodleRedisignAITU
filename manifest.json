@@ -1,0 +1,33 @@
+{
+	"manifest_version": 3,
+	"name": "AITU LMS+",
+	"description": "A modern, clean, and unified redesign for the Astana IT University LMS by arlan-6",
+	"version": "1.0",
+	"permissions": [
+		"storage"
+	],
+	"action": {
+		"default_popup": "hello.html",
+		"default_title": "LMS Redesign",
+		"default_icon": "icon.ico"
+	},
+	"icons": {
+		"16": "icon.ico",
+		"32": "icon.ico",
+		"48": "icon.ico",
+		"128": "icon.ico"
+	},
+	"content_scripts": [
+		{
+			"matches": [
+				"https://lms.astanait.edu.kz/*"
+			],
+			"js": [
+				"content.js"
+			],
+			"css": [
+				"style.css"
+			]
+		}
+	]
+}
