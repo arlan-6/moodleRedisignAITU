@@ -7,15 +7,15 @@
 		"storage"
 	],
 	"action": {
-		"default_popup": "hello.html",
+		"default_popup": "popup.html",
 		"default_title": "LMS Redesign",
-		"default_icon": "icon.ico"
+		"default_icon": "assets/icon.ico"
 	},
 	"icons": {
-		"16": "icon.ico",
-		"32": "icon.ico",
-		"48": "icon.ico",
-		"128": "icon.ico"
+		"16": "assets/icon.ico",
+		"32": "assets/icon.ico",
+		"48": "assets/icon.ico",
+		"128": "assets/icon.ico"
 	},
 	"content_scripts": [
 		{
