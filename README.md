@@ -1,4 +1,4 @@
-# AITU LMS+ Redesign
+# AITU LMS+ Redesign [WIP]
 
 A modern, clean, and unified UI redesign for the Astana IT University LMS, built as a Chrome Extension.
 
